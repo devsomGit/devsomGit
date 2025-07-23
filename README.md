@@ -11,9 +11,8 @@
 - 🎓 I'm currently studying **Computer Science & Engineering** at **LPU**.
 - 💡 Exploring the fields of **Machine Learning**, **Data Analysis**, and **Java Development**.
 - ⚽ Passionate about **football** analytics and EDA projects on real-world datasets.
-- 🎤 I also enjoy writing **raps** with deep messages — J.Cole is a big inspiration!
 - 🌱 Currently learning **Recursion in Java**, **OOP**, and diving into **ML Projects**.
-- 📫 How to reach me: chakrabortysomtirtha@gmail.com | [LinkedIn](https://www.linkedin.com/in/somtirthachakraborty/)
+- 📫 How to reach me: [Gmail](chakrabortysomtirtha@gmail.com) | [LinkedIn](https://www.linkedin.com/in/somtirthachakraborty/) | [X](https://x.com/_Somx004)
 
 ---
 
@@ -21,7 +20,7 @@
 
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/-Python-333?style=for-the-badge&logo=python)
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![Java](https://img.shields.io/badge/Java_-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
@@ -47,41 +46,32 @@
 ![BlueJ](https://img.shields.io/badge/-BlueJ-333?style=for-the-badge&logo=java)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ---
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=somtirthachakraborty&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=somtirthachakraborty&layout=compact&theme=tokyonight" alt="Top Languages" height="160px"/>
+  
+  <img src="https://github-readme-stats.vercel.app/api?username=som-12211285&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=som-12211285&layout=compact&theme=tokyonight" alt="Top Languages" height="160px"/>
 </p>
 
 ---
-
-## 📌 Projects
-
-- 📊 [EDA on Premier League Dataset](https://github.com/som-12211285/EDA-on-PREMIER-LEAGUE)  
-  Performed full exploratory data analysis using Python libraries like Pandas, Seaborn, and Matplotlib to uncover insights about teams, players, goals, and match statistics.
-
-- 🌐 [Sports Club Website](https://github.com/som-12211285/SPORTS-CLUB-WEBSITE)  
-  A responsive website built with HTML, CSS, and JavaScript showcasing club details, player profiles, achievements, and contact forms.
-
-- 🔐 [Random Password Generator](https://github.com/som-12211285/Random-Password-Generator)  
-  A simple yet effective tool to generate secure random passwords with options for length and character types, built using HTML, CSS, and JavaScript.
-
----
-
-
-
+## 🏆 Achievements
+![](https://github-profile-trophy.vercel.app/?username=som-12211285&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=2&column=4)
 ---
 
 ## 📫 Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/somtirthachakraborty/])
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chakrabortysomtirtha@gmail.com)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/_Somx004)
-
+[![X](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_Somx004)
 ---
+[![Profile Views](https://komarev.com/ghpvc/?username=som-12211285&color=blueviolet&label=Profile%20Views&style=for-the-badge)](https://github.com/som-12211285)
+
+
+
 
 ⭐️ _Thanks for visiting my profile!_ 🌟
