@@ -5,7 +5,24 @@
 </p>
 
 ---
+<p align="center">
+  <!-- Profile Views Badge -->
+  <a href="https://github.com/som-12211285">
+    <img src="https://komarev.com/ghpvc/?username=som-12211285&color=blueviolet&label=Profile%20Views&style=for-the-badge" alt="Profile Views"/>
+  </a>
+</p>
 
+<p align="center">
+  <!-- Curved Image with Hover Effect -->
+  <img src="https://media.licdn.com/dms/image/v2/D4D12AQH2zQ0dNvmntQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1715952999841?e=2147483647&v=beta&t=Ffqv27FncRT1oBsuNQqA393jBjRq3JOsUh0zsbhE8Is" 
+       alt="Coding Visual" 
+       width="400" 
+       style="border-radius: 15px; transition: transform 0.3s ease-in-out;" 
+       onmouseover="this.style.transform='scale(1.05)'" 
+       onmouseout="this.style.transform='scale(1)'"/>
+</p>
+
+---
 ## 🧑‍💻 About Me
 
 - 🎓 I'm currently studying **Computer Science & Engineering** at **LPU**.
@@ -69,9 +86,5 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chakrabortysomtirtha@gmail.com)
 [![X](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_Somx004)
 ---
-[![Profile Views](https://komarev.com/ghpvc/?username=som-12211285&color=blueviolet&label=Profile%20Views&style=for-the-badge)](https://github.com/som-12211285)
-
-
-
 
 ⭐️ _Thanks for visiting my profile!_ 🌟
