@@ -9,7 +9,7 @@
 <br/>
 
 <!-- Social Badges -->
-<a href="https://www.linkedin.com/in/somtirthachakraborty/">
+<a href="https://www.linkedin.com/in/somtirtha18/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:chakrabortysomtirtha@gmail.com">
@@ -181,7 +181,7 @@ class Somtirtha:
 *I'm always open to collaborating on ML projects, backend systems, or anything interesting.*
 *Drop a message and let's connect!*
 
-<a href="https://www.linkedin.com/in/somtirthachakraborty/">
+<a href="https://www.linkedin.com/in/somtirtha18/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:chakrabortysomtirtha@gmail.com">
