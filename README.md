@@ -18,11 +18,11 @@
 <a href="https://x.com/_Somx004">
   <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
-<a href="https://github.com/som-12211285">
+<a href="https://github.com/devsomGit">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <br/>
-<img src="https://komarev.com/ghpvc/?username=som-12211285&color=6E40C9&label=Profile+Views&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=devsomGit&color=6E40C9&label=Profile+Views&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -127,12 +127,12 @@ class Somtirtha:
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=som-12211285&show_icons=true&theme=tokyonight&border_radius=12&count_private=true&hide_border=true&bg_color=0D1117&title_color=6E40C9&icon_color=6E40C9" height="175px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=som-12211285&layout=compact&theme=tokyonight&border_radius=12&hide_border=true&bg_color=0D1117&title_color=6E40C9" height="175px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=devsomGit&show_icons=true&theme=tokyonight&border_radius=12&count_private=true&hide_border=true&bg_color=0D1117&title_color=6E40C9&icon_color=6E40C9" height="175px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devsomGit&layout=compact&theme=tokyonight&border_radius=12&hide_border=true&bg_color=0D1117&title_color=6E40C9" height="175px"/>
 
   <br/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=som-12211285&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&ring=6E40C9&fire=6E40C9&currStreakLabel=6E40C9" height="175px"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devsomGit&theme=tokyonight&border_radius=12&hide_border=true&background=0D1117&ring=6E40C9&fire=6E40C9&currStreakLabel=6E40C9" height="175px"/>
 
 </div>
 
@@ -141,7 +141,7 @@ class Somtirtha:
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=som-12211285&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=7"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=devsomGit&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=7"/>
 </div>
 
 ---
@@ -149,7 +149,7 @@ class Somtirtha:
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=som-12211285&theme=tokyo-night&bg_color=0D1117&color=6E40C9&line=6E40C9&point=ffffff&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devsomGit&theme=tokyo-night&bg_color=0D1117&color=6E40C9&line=6E40C9&point=ffffff&hide_border=true" width="100%"/>
 </div>
 
 ---
